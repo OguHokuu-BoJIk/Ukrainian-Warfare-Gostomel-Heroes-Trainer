@@ -1,4 +1,4 @@
-<p align="center"><img src="images/cover.jpg" alt="Ukrainian Warfare Gostomel Heroes Trainer 1.0" width="900"></p>
+<p align="center"><img src="images/cover.jpg" alt="Ukrainian Warfare: Gostomel Heroes Trainer 1.0" width="900"></p>
 
 # Трейнер и спаунер для «Гостомельских богатырей»
 
@@ -6,7 +6,7 @@
 
 ## Русский
 
-Программа для одиночных миссий Ukrainian Warfare Gostomel Heroes. Четыре режима для ваших юнитов и создание пехоты, техники и вертолётов прямо во время миссии.
+Программа для одиночных миссий Ukrainian Warfare: Gostomel Heroes. Четыре режима для ваших юнитов и создание пехоты, техники и вертолётов прямо во время миссии.
 
 **Нужно:** Windows 10 или 11, версия игры из Steam. Проверено на сборке Steam 25955358. Если игра обновилась и версия не подходит, трейнер сообщит об этом, а режимы не включатся.
 
@@ -51,7 +51,7 @@
 
 ## English
 
-A trainer and unit spawner for single player missions in Ukrainian Warfare Gostomel Heroes. Four toggles for your own units, plus infantry, vehicles and helicopters created on the spot during a mission.
+A trainer and unit spawner for single player missions in Ukrainian Warfare: Gostomel Heroes. Four toggles for your own units, plus infantry, vehicles and helicopters created on the spot during a mission.
 
 **The interface is in Russian only.** A translation of the buttons is given below.
 

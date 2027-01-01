@@ -1,6 +1,6 @@
 # Лицензия / License
 
-**Ukrainian Warfare Gostomel Heroes Trainer** © 2027 OguHokuu BoJIk. Все права защищены. All rights reserved.
+**Ukrainian Warfare: Gostomel Heroes Trainer** © 2027 OguHokuu BoJIk. Все права защищены. All rights reserved.
 
 Это не открытая (open source) лицензия. Русский текст основной, английский приведён для удобства.
 This is not an open source licence. The Russian text prevails; the English text is provided for convenience.
@@ -45,6 +45,6 @@ The program is provided "as is", without warranty. To the extent permitted by la
 
 ## Чужие права / Third-party rights
 
-Ukrainian Warfare Gostomel Heroes принадлежит студии Cats Who Play. Трейнер с ней не связан и не содержит файлов игры. На снимках экрана видна графика игры, права на неё принадлежат её владельцам, и эта лицензия на неё не распространяется.
+Ukrainian Warfare: Gostomel Heroes принадлежит студии Cats Who Play. Трейнер с ней не связан и не содержит файлов игры. На снимках экрана видна графика игры, права на неё принадлежат её владельцам, и эта лицензия на неё не распространяется.
 
-Ukrainian Warfare Gostomel Heroes belongs to Cats Who Play. The trainer is not affiliated with the studio and contains no game files. Screenshots show game graphics that belong to their respective owners and are not covered by this licence.
+Ukrainian Warfare: Gostomel Heroes belongs to Cats Who Play. The trainer is not affiliated with the studio and contains no game files. Screenshots show game graphics that belong to their respective owners and are not covered by this licence.
